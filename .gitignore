@@ -1,0 +1,92 @@
+# ============================================================
+# 智审慧计 (Audit Platform) - .gitignore
+# ============================================================
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist-python/
+build/
+.eggs/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+.Python
+venv/
+.venv/
+ENV/
+env/
+*.whl
+
+# ---- Node / Vue ----
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.temp/
+frontend/.cache/
+*.local
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- 环境变量与密钥 ----
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.secret
+
+# ---- 日志 ----
+logs/
+*.log
+log/
+
+# ---- 上传文件 ----
+uploads/
+public/uploads/
+
+# ---- 数据库 ----
+*.sql.bak
+*.sql.gz
+database/backup/
+
+# ---- 运行时 ----
+*.pid
+*.sock
+*.seed
+
+# ---- 测试与覆盖率 ----
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+pytest_cache/
+junit/
+
+# ---- 构建产物 ----
+*.map
+*.min.js
+*.min.css
+
+# ---- 系统文件 ----
+.workbuddy/
